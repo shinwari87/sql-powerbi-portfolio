@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="318" viewBox="0 0 760 318" role="img" aria-label="Share of parcels with rights secured, by project">
+<rect width="760" height="318" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;fill:#1f2328}.s{fill:#59636e;font-size:12px}.n{font-size:14px;font-weight:600}.v{font-size:13px;font-weight:600}</style>
+<text x="24" y="38" font-size="18" font-weight="700">Rights secured before construction</text>
+<text x="24" y="60" class="s">Share of parcels with a signed agreement or later · fictional data · snapshot 31 Oct 2026</text>
+<text x="24" y="104" class="n">Ridgeline 115 kV Rebuild</text>
+<text x="24" y="122" class="s">Construction starts 2027-03-01 · 26 parcels</text>
+<rect x="270" y="94" width="360" height="20" rx="4" fill="#eef1f4"/>
+<rect x="270" y="94" width="318.6" height="20" rx="4" fill="#1a7f37"/>
+<text x="642" y="109" class="v">88%</text>
+<text x="270" y="132" class="s">0 parcels at risk or past the need date</text>
+<text x="24" y="168" class="n">Harbor Line Light Rail Extension</text>
+<text x="24" y="186" class="s">Construction starts 2027-01-15 · 22 parcels</text>
+<rect x="270" y="158" width="360" height="20" rx="4" fill="#eef1f4"/>
+<rect x="270" y="158" width="229.0" height="20" rx="4" fill="#bf8700"/>
+<text x="642" y="173" class="v">64%</text>
+<text x="270" y="196" class="s">8 parcels at risk or past the need date</text>
+<text x="24" y="232" class="n">Cascade Substation Expansion</text>
+<text x="24" y="250" class="s">Construction starts 2026-12-01 · 12 parcels</text>
+<rect x="270" y="222" width="360" height="20" rx="4" fill="#eef1f4"/>
+<rect x="270" y="222" width="180.0" height="20" rx="4" fill="#cf222e"/>
+<text x="642" y="237" class="v">50%</text>
+<text x="270" y="260" class="s">6 parcels at risk or past the need date</text>
+</svg>

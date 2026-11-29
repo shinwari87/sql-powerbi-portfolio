@@ -1,0 +1,66 @@
+project_id,parcel_number,owner_name,interest_type,acres,possession_needed_by,source_system
+P100,148-001-760,Kestrel LLC,Permanent easement,3.03,2026-12-31,ROW tracker
+P100,179-002-579,Calloway Holdings,Permanent easement,2.25,2027-01-30,ROW tracker
+P100,111-003-573,Vale Family Trust,Temporary construction easement,3.49,2027-01-30,ROW tracker
+P100,184-004-223,Rowan Properties,Fee acquisition,2.83,2027-01-30,ROW tracker
+P100,142-005-637,Holloway Holdings,Permanent easement,2.54,2026-12-01,ROW tracker
+P100,127-006-116,Fairweather Estate,Temporary construction easement,1.62,2026-12-01,ROW tracker
+P100,112007191,Alder Properties,Permanent easement,3.17,2027-01-15,ROW tracker
+P100, 146-008-808 ,Dunmore LLC,Permanent easement,1.81,2027-01-15,ROW tracker
+P100,132-009-826,Pembrook Estate,Permanent easement,3.30,2027-01-30,ROW tracker
+P100,173-010-474,Pembrook Family Trust,Permanent easement,2.72,2027-01-30,ROW tracker
+P100,155-011-201,Thorne Family Trust,Temporary construction easement,0.66,2027-01-30,ROW tracker
+P100,137-012-548,Birch Properties,Permanent easement,1.35,2026-12-31,ROW tracker
+P100,137012548,BIRCH PROPERTIES,Permanent easement,1.35,2026-12-31,GIS export
+P100, 173-013-619 ,Juniper Holdings,Temporary construction easement,3.17,2027-01-15,ROW tracker
+P100,174-014-481,Birch Family Trust,Permanent easement,0.19,2026-12-31,ROW tracker
+P100,117-015-725,Juniper Family Trust,Temporary construction easement,1.97,2026-12-01,ROW tracker
+P100,155-016-277,Ingram Family Trust,Fee acquisition,1.52,2027-01-15,ROW tracker
+P100,177-017-514,Sterling Properties,Permanent easement,0.77,2027-01-30,ROW tracker
+P100,177017514,STERLING PROPERTIES,Permanent easement,0.77,2027-01-30,GIS export
+P100,183-018-976,Dunmore Holdings,Temporary construction easement,3.23,2027-01-15,ROW tracker
+P100,183018976,DUNMORE HOLDINGS,Temporary construction easement,3.23,2027-01-15,GIS export
+P100,158-019-689,Thorne Properties,Permanent easement,2.43,2027-01-15,ROW tracker
+P100,140-020-441,Marsh Holdings,Fee acquisition,0.97,2027-01-15,ROW tracker
+P100,115-021-145,Fairweather Holdings,Permanent easement,1.68,2027-01-15,ROW tracker
+P100, 190-022-899 ,Oakes Holdings,Temporary construction easement,0.86,2027-01-15,ROW tracker
+P100, 199-023-478 ,Vale LLC,Permanent easement,3.03,2026-12-01,ROW tracker
+P100,196-024-504,Birch Estate,Permanent easement,1.21,2027-01-15,ROW tracker
+P100,192-025-786,Oakes LLC,Fee acquisition,0.62,2026-12-31,ROW tracker
+P100,199-026-449,Linden Properties,Permanent easement,3.32,2027-01-30,ROW tracker
+P200,242-001-768,Rowan Holdings,Permanent easement,1.38,2026-12-01,ROW tracker
+P200,216-002-777,Birch Holdings,Permanent easement,2.31,2026-11-16,ROW tracker
+P200,226003303,Sterling Holdings,Permanent easement,3.25,2026-12-16,ROW tracker
+P200,226-004-904,Dunmore Properties,Temporary construction easement,1.99,2026-10-17,ROW tracker
+P200,249-005-205,Yarrow Properties,Fee acquisition,3.01,2026-12-01,ROW tracker
+P200,258-006-187,Kestrel Estate,Fee acquisition,3.33,2026-12-01,ROW tracker
+P200,233-007-725,Oakes Estate,Permanent easement,0.21,2026-12-16,ROW tracker
+P200,237-008-217,Marsh Properties,Permanent easement,1.00,2026-12-01,ROW tracker
+P200,293-009-601,Pembrook Holdings,Temporary construction easement,0.83,2026-11-16,ROW tracker
+P200, 266-010-290 ,Rowan Properties,Permanent easement,1.71,2026-10-17,ROW tracker
+P200,235011825,Linden LLC,Temporary construction easement,0.29,2026-11-16,ROW tracker
+P200,233012230,Underhill Estate,Temporary construction easement,1.00,2026-11-16,ROW tracker
+P200,259-013-458,Linden Holdings,Temporary construction easement,1.17,2026-12-16,ROW tracker
+P200,259013458,LINDEN HOLDINGS,Temporary construction easement,1.17,2026-12-16,GIS export
+P200,247-014-731,Ingram Holdings,Temporary construction easement,3.08,2026-10-17,ROW tracker
+P200,247014731,INGRAM HOLDINGS,Temporary construction easement,3.08,2026-10-17,GIS export
+P200, 273-015-913 ,Juniper Properties,Permanent easement,3.05,2026-12-01,ROW tracker
+P200,247-016-234,Marsh Family Trust,Permanent easement,1.23,2026-10-17,ROW tracker
+P200,294-017-618,Northcott Holdings,Permanent easement,2.54,2026-10-17,ROW tracker
+P200,274018233,Sterling Family Trust,Temporary construction easement,0.08,2026-12-16,ROW tracker
+P200,299-019-800,Calloway Properties,Temporary construction easement,0.22,2026-12-01,ROW tracker
+P200,244-020-157,Ellery Properties,Permanent easement,1.34,2026-12-01,ROW tracker
+P200,270-021-527,Whitlock LLC,Permanent easement,0.43,2026-10-17,ROW tracker
+P200,238-022-393,Rowan Holdings,Permanent easement,0.78,2026-12-01,ROW tracker
+P300,329-001-698,Garrow Family Trust,Permanent easement,0.31,2026-10-17,ROW tracker
+P300,342-002-357,Linden Properties,Fee acquisition,1.56,2026-09-02,ROW tracker
+P300,335-003-393,Dunmore Holdings,Fee acquisition,0.88,2026-09-02,ROW tracker
+P300,388-004-277,Alder Family Trust,Temporary construction easement,1.17,2026-11-01,ROW tracker
+P300,329005513,Whitlock Estate,Temporary construction easement,0.91,2026-10-02,ROW tracker
+P300,342-006-390,Oakes LLC,Permanent easement,0.65,2026-11-01,ROW tracker
+P300,399-007-819,Yarrow Estate,Temporary construction easement,2.86,2026-10-02,ROW tracker
+P300,332008398,Dunmore Properties,Permanent easement,0.50,2026-10-17,ROW tracker
+P300,391009613,Alder Holdings,Permanent easement,2.85,2026-10-02,ROW tracker
+P300,393-010-714,Whitlock Holdings,Permanent easement,0.18,2026-09-02,ROW tracker
+P300,364-011-383,Fairweather Properties,Temporary construction easement,2.28,2026-11-01,ROW tracker
+P300,381-012-579,Whitlock Holdings,Permanent easement,0.31,2026-11-01,ROW tracker

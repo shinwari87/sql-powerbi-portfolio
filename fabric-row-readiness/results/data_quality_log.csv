@@ -1,0 +1,6 @@
+check_name,rows_affected
+Parcel rows removed as duplicates,5
+Parcel numbers reformatted,19
+Milestone stage names standardised,134
+Milestone events dropped for a blank date,9
+Payments with no matching parcel,0

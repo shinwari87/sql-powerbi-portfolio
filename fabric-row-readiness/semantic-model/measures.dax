@@ -1,0 +1,38 @@
+// Measures in the "ROW Acquisition" semantic model (Direct Lake on gold_parcel_status and gold_project_summary).
+// Relationships: gold_project_summary[project_id] 1 —— * gold_parcel_status[project_id]
+
+Parcels = COUNTROWS ( gold_parcel_status )
+
+Rights Secured =
+CALCULATE ( [Parcels], gold_parcel_status[readiness] = "Rights secured" )
+
+% Rights Secured = DIVIDE ( [Rights Secured], [Parcels] )
+
+Parcels At Risk =
+CALCULATE (
+    [Parcels],
+    gold_parcel_status[readiness] IN { "At risk", "Past need date" }
+)
+
+Amount Paid = SUM ( gold_parcel_status[amount_paid] )
+
+Budget For Paid Parcels =
+CALCULATE ( SUM ( gold_parcel_status[approved_budget] ), gold_parcel_status[amount_paid] > 0 )
+
+Net Variance = [Amount Paid] - [Budget For Paid Parcels]
+
+Parcels Over Budget = SUM ( gold_parcel_status[is_over_budget] )
+
+// Red / amber / green for the project table's conditional formatting.
+Readiness Colour =
+VAR pct = [% Rights Secured]
+VAR risk = [Parcels At Risk]
+RETURN
+    SWITCH ( TRUE (), risk = 0, "#2E7D32", pct >= 0.6, "#F9A825", "#C62828" )
+
+// Days until the earliest open parcel is needed, for the "next deadline" card.
+Days To Next Need Date =
+CALCULATE (
+    MIN ( gold_parcel_status[days_until_needed] ),
+    gold_parcel_status[readiness] <> "Rights secured"
+)

@@ -1,0 +1,61 @@
+project_id,parcel_number,owner_name,interest_type,acres,approved_budget,amount_paid,current_stage,stage_order,last_milestone_date,possession_needed_by,days_until_needed,budget_variance,is_over_budget,readiness
+P100,111-003-573,Vale Family Trust,Temporary construction easement,3.49,21000.0,24575.18,Payment issued,4,2026-08-12,2027-01-30,91,3575.18,1,Rights secured
+P100,112-007-191,Alder Properties,Permanent easement,3.17,65400.0,73383.59,Recorded,5,2026-06-28,2027-01-15,76,7983.59,1,Rights secured
+P100,115-021-145,Fairweather Holdings,Permanent easement,1.68,33200.0,29340.75,Payment issued,4,2026-04-03,2027-01-15,76,-3859.25,0,Rights secured
+P100,117-015-725,Juniper Family Trust,Temporary construction easement,1.97,15400.0,13738.05,Recorded,5,2026-10-04,2026-12-01,31,-1661.95,0,Rights secured
+P100,127-006-116,Fairweather Estate,Temporary construction easement,1.62,11500.0,14443.37,Recorded,5,2026-09-25,2026-12-01,31,2943.37,1,Rights secured
+P100,132-009-826,Pembrook Estate,Permanent easement,3.3,62700.0,0.0,Offer delivered,2,2026-05-06,2027-01-30,91,,0,On track
+P100,137-012-548,Birch Properties,Permanent easement,1.35,30500.0,25857.24,Recorded,5,2026-05-07,2026-12-31,61,-4642.76,0,Rights secured
+P100,140-020-441,Marsh Holdings,Fee acquisition,0.97,62400.0,53357.03,Payment issued,4,2026-07-18,2027-01-15,76,-9042.97,0,Rights secured
+P100,142-005-637,Holloway Holdings,Permanent easement,2.54,51400.0,49053.47,Recorded,5,2026-08-17,2026-12-01,31,-2346.53,0,Rights secured
+P100,146-008-808,Dunmore LLC,Permanent easement,1.81,30300.0,24854.37,Payment issued,4,2026-07-06,2027-01-15,76,-5445.63,0,Rights secured
+P100,148-001-760,Kestrel LLC,Permanent easement,3.03,64700.0,82005.07,Recorded,5,2026-08-22,2026-12-31,61,17305.07,1,Rights secured
+P100,155-011-201,Thorne Family Trust,Temporary construction easement,0.66,6000.0,5390.3,Payment issued,4,2026-07-20,2027-01-30,91,-609.7,0,Rights secured
+P100,155-016-277,Ingram Family Trust,Fee acquisition,1.52,93200.0,0.0,Agreement signed,3,2026-03-24,2027-01-15,76,,0,Rights secured
+P100,158-019-689,Thorne Properties,Permanent easement,2.43,44400.0,36496.45,Recorded,5,2026-08-01,2027-01-15,76,-7903.55,0,Rights secured
+P100,173-010-474,Pembrook Family Trust,Permanent easement,2.72,56900.0,0.0,Agreement signed,3,2026-04-08,2027-01-30,91,,0,Rights secured
+P100,173-013-619,Juniper Holdings,Temporary construction easement,3.17,21300.0,0.0,Offer delivered,2,2026-03-30,2027-01-15,76,,0,On track
+P100,174-014-481,Birch Family Trust,Permanent easement,0.19,6700.0,7672.82,Recorded,5,2026-08-31,2026-12-31,61,972.82,1,Rights secured
+P100,177-017-514,Sterling Properties,Permanent easement,0.77,15600.0,0.0,Agreement signed,3,2026-05-25,2027-01-30,91,,0,Rights secured
+P100,179-002-579,Calloway Holdings,Permanent easement,2.25,39100.0,32087.93,Recorded,5,2026-06-23,2027-01-30,91,-7012.07,0,Rights secured
+P100,183-018-976,Dunmore Holdings,Temporary construction easement,3.23,22500.0,22194.41,Recorded,5,2026-10-02,2027-01-15,76,-305.59,0,Rights secured
+P100,184-004-223,Rowan Properties,Fee acquisition,2.83,183900.0,0.0,Agreement signed,3,2026-06-30,2027-01-30,91,,0,Rights secured
+P100,190-022-899,Oakes Holdings,Temporary construction easement,0.86,8200.0,0.0,Owner contact,1,2026-01-27,2027-01-15,76,,0,On track
+P100,192-025-786,Oakes LLC,Fee acquisition,0.62,32300.0,31146.99,Recorded,5,2026-08-20,2026-12-31,61,-1153.01,0,Rights secured
+P100,196-024-504,Birch Estate,Permanent easement,1.21,27200.0,26421.67,Payment issued,4,2026-07-13,2027-01-15,76,-778.33,0,Rights secured
+P100,199-023-478,Vale LLC,Permanent easement,3.03,60600.0,53913.06,Recorded,5,2026-07-19,2026-12-01,31,-6686.94,0,Rights secured
+P100,199-026-449,Linden Properties,Permanent easement,3.32,55200.0,49630.04,Recorded,5,2026-07-29,2027-01-30,91,-5569.96,0,Rights secured
+P200,216-002-777,Birch Holdings,Permanent easement,2.31,41600.0,36547.75,Recorded,5,2026-06-09,2026-11-16,16,-5052.25,0,Rights secured
+P200,226-003-303,Sterling Holdings,Permanent easement,3.25,68400.0,82020.2,Recorded,5,2026-08-04,2026-12-16,46,13620.2,1,Rights secured
+P200,226-004-904,Dunmore Properties,Temporary construction easement,1.99,15600.0,18551.07,Payment issued,4,2026-07-01,2026-10-17,-14,2951.07,1,Rights secured
+P200,233-007-725,Oakes Estate,Permanent easement,0.21,6300.0,0.0,Owner contact,1,2026-02-14,2026-12-16,46,,0,At risk
+P200,233-012-230,Underhill Estate,Temporary construction easement,1.0,8600.0,8383.0,Recorded,5,2026-07-29,2026-11-16,16,-217.0,0,Rights secured
+P200,235-011-825,Linden LLC,Temporary construction easement,0.29,4400.0,0.0,Owner contact,1,2026-03-05,2026-11-16,16,,0,At risk
+P200,237-008-217,Marsh Properties,Permanent easement,1.0,19400.0,17791.07,Payment issued,4,2026-09-07,2026-12-01,31,-1608.93,0,Rights secured
+P200,238-022-393,Rowan Holdings,Permanent easement,0.78,17400.0,0.0,Not started,0,,2026-12-01,31,,0,At risk
+P200,242-001-768,Rowan Holdings,Permanent easement,1.38,33500.0,32019.63,Payment issued,4,2026-06-18,2026-12-01,31,-1480.37,0,Rights secured
+P200,244-020-157,Ellery Properties,Permanent easement,1.34,25500.0,0.0,Not started,0,,2026-12-01,31,,0,At risk
+P200,247-014-731,Ingram Holdings,Temporary construction easement,3.08,19000.0,0.0,Agreement signed,3,2026-05-07,2026-10-17,-14,,0,Rights secured
+P200,247-016-234,Marsh Family Trust,Permanent easement,1.23,27800.0,0.0,Not started,0,,2026-10-17,-14,,0,Past need date
+P200,249-005-205,Yarrow Properties,Fee acquisition,3.01,162500.0,155515.79,Recorded,5,2026-08-20,2026-12-01,31,-6984.21,0,Rights secured
+P200,258-006-187,Kestrel Estate,Fee acquisition,3.33,188200.0,0.0,Offer delivered,2,2026-05-08,2026-12-01,31,,0,At risk
+P200,259-013-458,Linden Holdings,Temporary construction easement,1.17,9500.0,9227.77,Recorded,5,2026-08-30,2026-12-16,46,-272.23,0,Rights secured
+P200,266-010-290,Rowan Properties,Permanent easement,1.71,38200.0,0.0,Offer delivered,2,2026-02-16,2026-10-17,-14,,0,Past need date
+P200,270-021-527,Whitlock LLC,Permanent easement,0.43,11900.0,0.0,Owner contact,1,2026-03-18,2026-10-17,-14,,0,Past need date
+P200,273-015-913,Juniper Properties,Permanent easement,3.05,50000.0,0.0,Agreement signed,3,2026-07-20,2026-12-01,31,,0,Rights secured
+P200,274-018-233,Sterling Family Trust,Temporary construction easement,0.08,2900.0,3185.89,Recorded,5,2026-07-18,2026-12-16,46,285.89,1,Rights secured
+P200,293-009-601,Pembrook Holdings,Temporary construction easement,0.83,7800.0,6448.8,Recorded,5,2026-06-23,2026-11-16,16,-1351.2,0,Rights secured
+P200,294-017-618,Northcott Holdings,Permanent easement,2.54,58100.0,0.0,Agreement signed,3,2026-06-20,2026-10-17,-14,,0,Rights secured
+P200,299-019-800,Calloway Properties,Temporary construction easement,0.22,3700.0,0.0,Agreement signed,3,2026-04-17,2026-12-01,31,,0,Rights secured
+P300,329-001-698,Garrow Family Trust,Permanent easement,0.31,7800.0,0.0,Offer delivered,2,2026-03-02,2026-10-17,-14,,0,Past need date
+P300,329-005-513,Whitlock Estate,Temporary construction easement,0.91,8200.0,9555.13,Recorded,5,2026-08-26,2026-10-02,-29,1355.13,1,Rights secured
+P300,332-008-398,Dunmore Properties,Permanent easement,0.5,11400.0,11254.39,Payment issued,4,2026-06-24,2026-10-17,-14,-145.61,0,Rights secured
+P300,335-003-393,Dunmore Holdings,Fee acquisition,0.88,52500.0,0.0,Offer delivered,2,2026-04-05,2026-09-02,-59,,0,Past need date
+P300,342-002-357,Linden Properties,Fee acquisition,1.56,74000.0,0.0,Not started,0,,2026-09-02,-59,,0,Past need date
+P300,342-006-390,Oakes LLC,Permanent easement,0.65,13900.0,11475.98,Recorded,5,2026-06-04,2026-11-01,1,-2424.02,0,Rights secured
+P300,364-011-383,Fairweather Properties,Temporary construction easement,2.28,15700.0,0.0,Not started,0,,2026-11-01,1,,0,At risk
+P300,381-012-579,Whitlock Holdings,Permanent easement,0.31,7500.0,0.0,Owner contact,1,2026-01-26,2026-11-01,1,,0,At risk
+P300,388-004-277,Alder Family Trust,Temporary construction easement,1.17,9000.0,8106.34,Recorded,5,2026-05-17,2026-11-01,1,-893.66,0,Rights secured
+P300,391-009-613,Alder Holdings,Permanent easement,2.85,51400.0,49933.6,Recorded,5,2026-06-20,2026-10-02,-29,-1466.4,0,Rights secured
+P300,393-010-714,Whitlock Holdings,Permanent easement,0.18,6000.0,0.0,Agreement signed,3,2026-06-07,2026-09-02,-59,,0,Rights secured
+P300,399-007-819,Yarrow Estate,Temporary construction easement,2.86,20500.0,0.0,Not started,0,,2026-10-02,-29,,0,Past need date

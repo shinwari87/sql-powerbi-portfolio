@@ -9,13 +9,20 @@
 
 I turn operational records into reports that show which milestones are slipping, why, and where to act. I bring more than 15 years of project coordination and operations experience, including right-of-way data analysis for Puget Sound Energy and Sound Transit projects and document control for a $150 million UNDP program. [Read my résumé](RESUME.md).
 
-Three case studies use fictional data to answer operational questions. Each includes the source records, SQL, results, and a dashboard that opens on a Mac or PC.
+Four case studies use fictional data to answer operational questions. Each includes the source records, SQL and results.
 
 | Case study | Decision | Tools |
 |---|---|---|
+| [Right-of-way parcel readiness](fabric-row-readiness/) | Will every parcel be ready before construction starts? | Microsoft Fabric, PySpark, T-SQL, Power BI, DAX |
 | [IT service desk response](support-sla/) | Which support queues miss response targets, and which tickets need attention now? | SQLite, Power BI, DAX, Python |
 | [Project delivery review](project-delivery/) | Which projects need a budget or schedule review first? | SQLite, Power BI, DAX, Python |
 | [Marketplace contribution](marketplace-profit/) | Which products earn money after refunds, shipping, fees, and advertising? | SQLite, Python |
+
+### Right-of-way parcel readiness on Microsoft Fabric
+
+![Share of parcels with rights secured, by project](fabric-row-readiness/preview.svg)
+
+Cascade Substation Expansion starts construction on 1 December 2026, but only 6 of its 12 parcels have signed agreements. A bronze, silver and gold lakehouse built with PySpark notebooks, T-SQL views and a Power BI Direct Lake model traces the gap back to the raw trackers. [Explore the Fabric project](fabric-row-readiness/).
 
 ### IT service desk response
 
@@ -34,10 +41,6 @@ Overall spend is below the portfolio budget, but that total hides two project ov
 ![Contribution by product. The folding kettle is the only loss-making product.](marketplace-profit/preview.svg)
 
 The folding kettle generated $1,121.66 in gross sales and lost $165.67 after variable costs and advertising. The case study traces that result to the underlying order lines and charges. [Explore the profit analysis](marketplace-profit/).
-
-## More projects
-
-**[Right-of-way acquisition analytics on Microsoft Fabric](https://github.com/shinwari87/fabric-row-acquisition-analytics)** asks whether every parcel will be ready before construction starts. It builds a bronze, silver and gold lakehouse with PySpark notebooks, T-SQL views and a Power BI Direct Lake model on fictional parcel data.
 
 ## Certifications
 
@@ -64,5 +67,7 @@ python3 tools/build_previews.py
 python3 tools/build_powerbi.py
 python3 tools/build_support.py
 ```
+
+The Fabric project has its own commands; see [fabric-row-readiness](fabric-row-readiness/).
 
 All projects, transactions, costs, dates, and products are illustrative. The data come from no employer, client, or customer records.

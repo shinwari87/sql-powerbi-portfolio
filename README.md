@@ -35,6 +35,10 @@ Overall spend is below the portfolio budget, but that total hides two project ov
 
 The folding kettle generated $1,121.66 in gross sales and lost $165.67 after variable costs and advertising. The case study traces that result to the underlying order lines and charges. [Explore the profit analysis](marketplace-profit/).
 
+## More projects
+
+**[Right-of-way acquisition analytics on Microsoft Fabric](https://github.com/shinwari87/fabric-row-acquisition-analytics)** asks whether every parcel will be ready before construction starts. It builds a bronze, silver and gold lakehouse with PySpark notebooks, T-SQL views and a Power BI Direct Lake model on fictional parcel data.
+
 ## Certifications
 
 | Certification | Issuer | Earned | Valid through | Credential ID |

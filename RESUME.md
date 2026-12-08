@@ -9,7 +9,7 @@ Microsoft Certified: Fabric Analytics Engineer Associate · Microsoft Certified:
 
 ## Profile
 
-I use SQL, Power BI, and Excel to turn operational data into reports that show teams which milestones are slipping, the reason for the delay, and where to take action. I bring more than 15 years of project coordination and operations experience. At the United Nations Development Programme I led a team of 10 that maintained records for a $150 million program and prepared documentation for donor reviews and audits. That work shaped how I report: every figure should trace back to its source and be clear to the person using it.
+As a Microsoft-certified Power BI Data Analyst Associate and SQL AI Developer Associate, I use SQL, Power BI, and Excel to turn operational data into reports that show teams which milestones are slipping, the reason for the delay, and where to take action. I bring more than 15 years of project coordination and operations experience, along with a PMP certification. For a Mercor AI evaluation project, I built a synthetic healthcare dataset, wrote the evaluation tasks and scoring criteria, and analyzed incorrect responses to find where the models' reasoning broke down. At the United Nations Development Programme I led a team of 10 that maintained records for a $150 million program and prepared documentation for donor reviews and audits. That work shaped how I report: every figure should trace back to its source and be clear to the person using it.
 
 ## Core expertise
 
@@ -22,38 +22,47 @@ I use SQL, Power BI, and Excel to turn operational data into reports that show t
 
 ## Experience
 
-### Senior ROW Data Analyst
+### ROW Data Analyst
 **Actalent Services · Client: Puget Sound Energy** · Sep 2026 – present
 
-- Build and maintain Power BI dashboards showing parcels acquired, outstanding easements, upcoming deadlines, and readiness for construction.
-- Use SQL and Excel to reconcile data across ROW tracking systems, GIS maps, and payment records.
-- Monitor acquisition costs against approved budgets and flag outstanding payments, forecast changes, and cost overruns.
-- Identify parcels that could delay survey access, permitting, or construction, and alert project managers with the issue, responsible party, and next action.
-- Lead data quality reviews, set reporting standards, and train team members on consistent data entry and documentation.
-- Prepare weekly reports for clients and project leadership that summarize progress, explain delays, and highlight decisions needed.
+- Build Power BI dashboards and DAX measures that track parcel readiness, outstanding easements, and upcoming deadlines for construction planning.
+- Write SQL queries and Excel lookups to reconcile parcel IDs across project trackers, GIS data, and payment records, and investigate mismatches.
+- Compare acquisition costs with approved budgets in Power BI and flag unpaid amounts, forecast changes, and cost overruns.
+- Produce weekly KPI reports for project managers that show schedule risks, the owner of each open issue, and decisions needed.
+- Build cost estimate models in Excel, document labor and expense assumptions, and identify missing inputs for management review.
+- Run data quality reviews for duplicate records, missing fields, and outdated dates, and document each correction.
+- Define reporting standards and data entry rules, and train colleagues to validate records against source documents.
+- Validate that agreement, payment, and recording data is complete for audits and project closeout reporting.
 
 ### ROW Data Analyst
 **Contract Land Staff, LLC · Bellevue, WA · Client: Sound Transit** · Nov 2024 – Sep 2026
 
-- Built and updated Power BI dashboards showing acquisition progress, outstanding easements, upcoming deadlines, and construction readiness.
-- Used SQL and Excel to reconcile parcel data across ROW databases, GIS layers, acquisition trackers, and payment records.
-- Compared offers, approved settlements, and payments against parcel budgets, and flagged cost differences for review.
-- Ran data quality checks for duplicate parcels, missing fields, and outdated milestone dates, and documented corrections to project reporting standards.
+- Analyzed acquisition milestone data for 80+ parcels across the West Seattle, Everett, and Ballard Link extensions and compared it with design schedules to identify access and title risks.
+- Built and maintained acquisition trackers in Excel, logging each stage from first owner contact through payment and recording.
+- Reconciled parcel identifiers across GIS layers, acquisition trackers, and payment records with SQL, checking for duplicates, missing fields, and outdated milestone dates.
+- Built Power BI progress reports showing which open agreements put survey or construction dates at risk.
+- Performed variance analysis comparing offers and payments with approved budgets, and maintained the data history for 30 negotiated settlements.
+- Created exception reports that listed missing rights of entry and the deadlines affected.
+- Prepared weekly status reports summarizing completed work, trends in delays, and items needing follow-up.
 
-### ROW Data Technician
+### ROW Data Analyst
 **Jimale Technical Services · Seattle, WA** · Mar 2023 – Nov 2024
 
-- Entered and validated parcel, owner, and acquisition data against deeds, title reports, assessor records, and parcel maps.
-- Maintained Excel trackers and status lists for unsigned agreements, missing documents, and upcoming due dates.
-- Checked that parcel identifiers matched across maps, spreadsheets, and electronic folders, and flagged mismatches.
+- Managed a database of acquisition records for 200+ properties, entering and updating owner, parcel, and date fields.
+- Built Excel status reports and pivot tables for unsigned agreements, missing documents, and upcoming deadlines.
+- Validated ownership and parcel ID data against deeds, assessor records, and maps, and resolved mismatches with title staff.
+- Set up a file naming and indexing system so documents could be searched by parcel number.
+- Linked payment amounts, dates, and recording numbers to parcel records to create an audit-ready data trail.
 
 ### Client Support Data Analyst
 **Star Protection Agency LLC / Allied Universal · Bellevue, WA** · Nov 2019 – Jan 2023
 
-- Built Power BI dashboards tracking ticket volume, first response time, resolution time, backlog, and customer satisfaction.
-- Used SQL and Excel to combine ticket histories, client account records, and survey responses.
-- Monitored response and resolution times against service-level agreements and flagged cases nearing their deadlines.
-- Measured whether changes to ticket routing, agent training, or help articles reduced repeat contacts and improved resolution times.
+- Maintained CRM and ticketing data and cleaned it by removing duplicate cases and fixing missing timestamps and inconsistent categories.
+- Combined ticket histories, CRM records, and survey responses in SQL and Excel to compare service demand across 36 client accounts by channel and time of day.
+- Built Power BI dashboards for backlog, first response time, resolution time, and customer satisfaction, and flagged cases near service-level deadlines.
+- Analyzed reopened tickets and repeat contacts to find the root causes of recurring problems.
+- Measured the impact of changes to ticket routing, agent training, and help articles on repeat contacts and resolution times.
+- Built timesheet and activity reports for a 12-person team and used staffing and incident data to plan coverage across client accounts.
 
 ### Project Coordinator – Document Control
 **United Nations Development Programme · Kabul, Afghanistan** · Mar 2015 – May 2019

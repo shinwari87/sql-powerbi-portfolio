@@ -61,5 +61,5 @@ Every project, parcel, owner, amount and date is invented by [tools/generate_dat
 
 ---
 
-**Nasratullah Shinwari** · Senior right-of-way data analyst · PMP · Microsoft Certified: Fabric Analytics Engineer, SQL AI Developer and Power BI Data Analyst Associate
+**Nasratullah Shinwari** · Right-of-way data analyst · PMP · Microsoft Certified: Fabric Analytics Engineer, SQL AI Developer and Power BI Data Analyst Associate
 More work: [all case studies](../README.md) · [Résumé](../RESUME.md)
